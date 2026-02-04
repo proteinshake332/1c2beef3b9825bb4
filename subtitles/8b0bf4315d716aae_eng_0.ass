@@ -1,0 +1,579 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:02.53,Default,,0,0,0,,What? I have to give a speech?
+Dialogue: 0,0:00:02.53,0:00:04.40,Default,,0,0,0,,(Ah-Mah over phone)\N'Oh, don't worry,\Nthere shouldn't be more'
+Dialogue: 0,0:00:04.40,0:00:06.07,Default,,0,0,0,,'than a thousand guests.'
+Dialogue: 0,0:00:06.07,0:00:07.77,Default,,0,0,0,,A thousand? Ah-Mah!
+Dialogue: 0,0:00:07.77,0:00:10.04,Default,,0,0,0,,Look, I'm alright\Nstanding in front of people
+Dialogue: 0,0:00:10.03,0:00:11.36,Default,,0,0,0,,with a guitar slung around me
+Dialogue: 0,0:00:11.37,0:00:13.87,Default,,0,0,0,,but a speech, oh, do I have to?
+Dialogue: 0,0:00:13.87,0:00:16.67,Default,,0,0,0,,'It is the Magical Convergence,\NJuniper.'
+Dialogue: 0,0:00:16.67,0:00:19.47,Default,,0,0,0,,The Te Xuan Ze\Nmust address the gathering.
+Dialogue: 0,0:00:19.47,0:00:22.24,Default,,0,0,0,,(Juniper)\N'But you're a Te Xuan Ze, too.'
+Dialogue: 0,0:00:22.23,0:00:23.43,Default,,0,0,0,,And you got experience.
+Dialogue: 0,0:00:23.43,0:00:25.60,Default,,0,0,0,,The years of practice,\Nthe knowledge.
+Dialogue: 0,0:00:25.60,0:00:27.77,Default,,0,0,0,,The lack of throwing up\Nin front of large groups.
+Dialogue: 0,0:00:27.77,0:00:29.37,Default,,0,0,0,,(Ah-Mah)\N'You know I am retired.'
+Dialogue: 0,0:00:29.37,0:00:31.50,Default,,0,0,0,,Yeah, but, Ah-Mah,\NI've only been at this whole
+Dialogue: 0,0:00:31.50,0:00:34.50,Default,,0,0,0,,``Battling the evil`` thingies\Nfor a little while.
+Dialogue: 0,0:00:34.50,0:00:36.07,Default,,0,0,0,,I'm still a rookie.
+Dialogue: 0,0:00:36.53,0:00:37.76,Default,,0,0,0,,thump
+Dialogue: 0,0:00:38.77,0:00:41.00,Default,,0,0,0,,whoosh whoosh
+Dialogue: 0,0:00:41.00,0:00:43.33,Default,,0,0,0,,Yeah, bring it on,\Nya big rib roast.
+Dialogue: 0,0:00:43.33,0:00:46.10,Default,,0,0,0,,This isn't my first time\Nat the rodeo.
+Dialogue: 0,0:00:46.10,0:00:48.30,Default,,0,0,0,,[snorting]
+Dialogue: 0,0:00:49.43,0:00:50.76,Default,,0,0,0,,whoosh
+Dialogue: 0,0:00:50.77,0:00:52.17,Default,,0,0,0,,thud
+Dialogue: 0,0:00:55.93,0:00:57.60,Default,,0,0,0,,[growls]
+Dialogue: 0,0:00:57.60,0:00:59.60,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:01.40,0:01:03.43,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:01:06.70,0:01:07.80,Default,,0,0,0,,'Yup, a classic.'
+Dialogue: 0,0:01:07.80,0:01:10.00,Default,,0,0,0,,But it gets them every time.
+Dialogue: 0,0:01:10.00,0:01:11.57,Default,,0,0,0,,Huh. Pretty good for the rookie.
+Dialogue: 0,0:01:11.57,0:01:13.84,Default,,0,0,0,,That's one unconscious\Nside of beef.
+Dialogue: 0,0:01:13.83,0:01:15.10,Default,,0,0,0,,What, that?
+Dialogue: 0,0:01:15.10,0:01:16.77,Default,,0,0,0,,[laughs]\NAre you kidding me?
+Dialogue: 0,0:01:16.77,0:01:19.94,Default,,0,0,0,,He slipped and, I'm pretty sure\Nhe has bronchitis.
+Dialogue: 0,0:01:19.93,0:01:21.56,Default,,0,0,0,,No, in very little time
+Dialogue: 0,0:01:21.57,0:01:24.30,Default,,0,0,0,,you have become an extremely\Nadept warrior.
+Dialogue: 0,0:01:24.30,0:01:26.30,Default,,0,0,0,,Yeah, well, you could have\Nhelped out a little.
+Dialogue: 0,0:01:26.30,0:01:29.83,Default,,0,0,0,,Juniper, it's not\Nmy job anymore. It's yours.
+Dialogue: 0,0:01:29.83,0:01:31.93,Default,,0,0,0,,Need I remind you\Nthat I'm really
+Dialogue: 0,0:01:31.93,0:01:33.96,Default,,0,0,0,,really old?
+Dialogue: 0,0:01:33.97,0:01:35.34,Default,,0,0,0,,Besides, I just had\Nmy nails done.
+Dialogue: 0,0:01:35.33,0:01:37.23,Default,,0,0,0,,Well, I wouldn't want\Nthe forces of darkness
+Dialogue: 0,0:01:37.23,0:01:39.10,Default,,0,0,0,,to get in the way\Nof your manicure.
+Dialogue: 0,0:01:39.10,0:01:40.57,Default,,0,0,0,,Oh-ho, you ain't kiddin'.
+Dialogue: 0,0:01:40.57,0:01:41.87,Default,,0,0,0,,These are French wrapped.
+Dialogue: 0,0:01:43.50,0:01:46.13,Default,,0,0,0,,♪ In a world\Nfull of monsters and demons ♪
+Dialogue: 0,0:01:46.13,0:01:48.70,Default,,0,0,0,,♪ June is the only one\Nwho sees them ♪
+Dialogue: 0,0:01:48.70,0:01:51.47,Default,,0,0,0,,♪ When evil beasts start\Ntheir plotting and scheming ♪
+Dialogue: 0,0:01:51.47,0:01:53.94,Default,,0,0,0,,♪ She kicks butt\Nand sends them home screaming ♪
+Dialogue: 0,0:01:53.93,0:01:57.13,Default,,0,0,0,,♪ Sends them home screaming ♪
+Dialogue: 0,0:01:57.13,0:02:00.90,Default,,0,0,0,,♪ Go go go ♪
+Dialogue: 0,0:02:00.90,0:02:02.43,Default,,0,0,0,,♪ You can't stop the girl ♪
+Dialogue: 0,0:02:02.43,0:02:06.16,Default,,0,0,0,,♪ Go go go ♪
+Dialogue: 0,0:02:06.17,0:02:07.80,Default,,0,0,0,,♪ You can't stop the girl ♪
+Dialogue: 0,0:02:07.80,0:02:10.53,Default,,0,0,0,,♪ When crazy creatures come\NJune has to stop them ♪
+Dialogue: 0,0:02:10.53,0:02:13.20,Default,,0,0,0,,♪ But she'd be happy\Nif it wasn't her problem ♪
+Dialogue: 0,0:02:13.20,0:02:15.77,Default,,0,0,0,,♪ And she's the one\Nwho has to resolve them ♪
+Dialogue: 0,0:02:15.77,0:02:18.47,Default,,0,0,0,,♪ Has to resolve them ♪
+Dialogue: 0,0:02:18.97,0:02:21.54,Default,,0,0,0,,♪ Go go go go ♪
+Dialogue: 0,0:02:22.43,0:02:25.33,Default,,0,0,0,,♪ You can't stop the girl ♪♪
+Dialogue: 0,0:02:27.90,0:02:30.10,Default,,0,0,0,,Every year, the most powerful
+Dialogue: 0,0:02:30.10,0:02:32.53,Default,,0,0,0,,enchanted creatures\Nin the known realms..
+Dialogue: 0,0:02:32.53,0:02:35.30,Default,,0,0,0,,...all of these monsters\Nand demons
+Dialogue: 0,0:02:35.30,0:02:36.70,Default,,0,0,0,,put aside their differences
+Dialogue: 0,0:02:36.70,0:02:38.73,Default,,0,0,0,,and come together for three days
+Dialogue: 0,0:02:38.73,0:02:40.46,Default,,0,0,0,,for the Magical Convergence.
+Dialogue: 0,0:02:40.47,0:02:43.50,Default,,0,0,0,,Oh, dude, are you kidding me?
+Dialogue: 0,0:02:43.50,0:02:46.03,Default,,0,0,0,,The All-Star\Ngame for monsters?
+Dialogue: 0,0:02:46.03,0:02:47.96,Default,,0,0,0,,Are we here to,\Nyou know
+Dialogue: 0,0:02:47.97,0:02:49.17,Default,,0,0,0,,keep the peace
+Dialogue: 0,0:02:49.17,0:02:50.80,Default,,0,0,0,,kick a few demon skulls
+Dialogue: 0,0:02:50.80,0:02:53.53,Default,,0,0,0,,if anyone gets out of line.
+Dialogue: 0,0:02:53.53,0:02:56.66,Default,,0,0,0,,You really have no idea\Nhow short you are, do ya?
+Dialogue: 0,0:02:56.67,0:02:58.04,Default,,0,0,0,,Juniper is here to address
+Dialogue: 0,0:02:58.03,0:03:00.00,Default,,0,0,0,,this collection\Nof magical elite
+Dialogue: 0,0:03:00.00,0:03:02.73,Default,,0,0,0,,as the mystical ambassador\Nof our world.
+Dialogue: 0,0:03:02.73,0:03:05.66,Default,,0,0,0,,It is a vital component\Nin maintaining peace.
+Dialogue: 0,0:03:05.67,0:03:07.70,Default,,0,0,0,,- Plus, I'm sick of doing it.\N- Nice.
+Dialogue: 0,0:03:07.70,0:03:10.67,Default,,0,0,0,,I don't mean to make light\Nof this event, Juniper.
+Dialogue: 0,0:03:10.67,0:03:12.37,Default,,0,0,0,,It is a hallowed gathering.
+Dialogue: 0,0:03:12.37,0:03:13.57,Default,,0,0,0,,'For nearly a millennium'
+Dialogue: 0,0:03:13.57,0:03:15.84,Default,,0,0,0,,'the greatest of all\Nmagic wielders'
+Dialogue: 0,0:03:15.83,0:03:17.93,Default,,0,0,0,,and the most formidable\Nmystical beasts
+Dialogue: 0,0:03:17.93,0:03:19.50,Default,,0,0,0,,they join together.
+Dialogue: 0,0:03:20.60,0:03:23.83,Default,,0,0,0,,This place is one\Nof great honor and wisdom.
+Dialogue: 0,0:03:23.83,0:03:25.23,Default,,0,0,0,,whoosh
+Dialogue: 0,0:03:25.87,0:03:28.07,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:03:28.90,0:03:31.27,Default,,0,0,0,,T-shirts, get your Monster Con
+Dialogue: 0,0:03:31.27,0:03:34.30,Default,,0,0,0,,t-shirts right here,\Nmultiple sizes
+Dialogue: 0,0:03:34.30,0:03:36.73,Default,,0,0,0,,'and multiple armholes.'
+Dialogue: 0,0:03:36.73,0:03:38.66,Default,,0,0,0,,Ugh! You gotta be kidding.
+Dialogue: 0,0:03:38.67,0:03:40.17,Default,,0,0,0,,Hey, don't complain.
+Dialogue: 0,0:03:40.17,0:03:42.64,Default,,0,0,0,,Last year, they held\Nit in the Underworld.
+Dialogue: 0,0:03:42.63,0:03:44.83,Default,,0,0,0,,The whole joint stunk\Nlike a monkey barbecue.
+Dialogue: 0,0:03:46.10,0:03:47.77,Default,,0,0,0,,May I direct you\Nto the registration area
+Dialogue: 0,0:03:47.77,0:03:50.64,Default,,0,0,0,,for your tow bags, name tags\Nand badges, thank you.
+Dialogue: 0,0:03:50.63,0:03:51.90,Default,,0,0,0,,Welcome, one and all
+Dialogue: 0,0:03:51.90,0:03:54.63,Default,,0,0,0,,to Monster Con 9-8-5,\Nit's mageroofic.
+Dialogue: 0,0:03:54.63,0:03:56.13,Default,,0,0,0,,Um, hi. Yeah.
+Dialogue: 0,0:03:56.13,0:03:58.16,Default,,0,0,0,,I'm Lee, first name, Juniper.
+Dialogue: 0,0:03:58.17,0:04:00.20,Default,,0,0,0,,Oh. Lee, Lee, Lee.
+Dialogue: 0,0:04:00.20,0:04:01.57,Default,,0,0,0,,Hmm, I don't see any.
+Dialogue: 0,0:04:01.57,0:04:03.70,Default,,0,0,0,,Are you sure you reserved\Nan attendance badge?
+Dialogue: 0,0:04:03.70,0:04:05.97,Default,,0,0,0,,Um, well, it might be under
+Dialogue: 0,0:04:05.97,0:04:07.20,Default,,0,0,0,,um, I, I don't know.
+Dialogue: 0,0:04:07.20,0:04:09.73,Default,,0,0,0,,- Te Xuan Ze.\N- Oh, the Te Xuan Ze.
+Dialogue: 0,0:04:09.73,0:04:11.83,Default,,0,0,0,,Yeah, sure. Uh, Arthur.
+Dialogue: 0,0:04:11.83,0:04:13.46,Default,,0,0,0,,The Te Xuan Ze is here.
+Dialogue: 0,0:04:14.43,0:04:15.36,Default,,0,0,0,,Juniper Lee.
+Dialogue: 0,0:04:15.37,0:04:17.30,Default,,0,0,0,,Hello, I'm Arthur Peterman.
+Dialogue: 0,0:04:17.30,0:04:19.47,Default,,0,0,0,,Monster Con guest coordinator.
+Dialogue: 0,0:04:19.47,0:04:21.94,Default,,0,0,0,,I'll be your handler\Nthroughout the entire convention
+Dialogue: 0,0:04:21.93,0:04:24.20,Default,,0,0,0,,and we've got\Na full schedule for you.
+Dialogue: 0,0:04:25.17,0:04:27.07,Default,,0,0,0,,But I thought I was just\Ngiving a speech.
+Dialogue: 0,0:04:27.07,0:04:29.20,Default,,0,0,0,,Oh, that's just\Nyour first lecture.
+Dialogue: 0,0:04:29.20,0:04:30.40,Default,,0,0,0,,Then there's the new mixer
+Dialogue: 0,0:04:30.40,0:04:32.00,Default,,0,0,0,,then your magical exhibition
+Dialogue: 0,0:04:32.00,0:04:33.27,Default,,0,0,0,,'then a group panel on fighting'
+Dialogue: 0,0:04:33.27,0:04:34.90,Default,,0,0,0,,magic with magic and then we..
+Dialogue: 0,0:04:34.90,0:04:37.63,Default,,0,0,0,,[gasps]\NGood heavens!
+Dialogue: 0,0:04:37.63,0:04:39.66,Default,,0,0,0,,'That's Jasmine Lee!'
+Dialogue: 0,0:04:39.67,0:04:41.04,Default,,0,0,0,,And here we go.
+Dialogue: 0,0:04:41.03,0:04:43.13,Default,,0,0,0,,Hello, how are you?
+Dialogue: 0,0:04:43.13,0:04:45.73,Default,,0,0,0,,I'm...fine. Oh, my gosh, oh..
+Dialogue: 0,0:04:45.73,0:04:46.83,Default,,0,0,0,,Dear me, I was, uh..
+Dialogue: 0,0:04:46.83,0:04:48.93,Default,,0,0,0,,I can't believe\NI'm standing here
+Dialogue: 0,0:04:48.93,0:04:50.43,Default,,0,0,0,,talking to Jasmine Lee.
+Dialogue: 0,0:04:50.43,0:04:52.63,Default,,0,0,0,,'Uh, my cousin\Nsaw you fight'
+Dialogue: 0,0:04:52.63,0:04:54.30,Default,,0,0,0,,'nine buck turtles.'
+Dialogue: 0,0:04:54.30,0:04:57.07,Default,,0,0,0,,He said you hit one so hard\Nthat it was spitting up
+Dialogue: 0,0:04:57.07,0:04:59.57,Default,,0,0,0,,like a gallon of hemlock jelly.
+Dialogue: 0,0:04:59.57,0:05:00.94,Default,,0,0,0,,Well, sounds familiar.
+Dialogue: 0,0:05:00.93,0:05:02.96,Default,,0,0,0,,Ah, I'm terribly sorry.\NPardon me.
+Dialogue: 0,0:05:02.97,0:05:05.67,Default,,0,0,0,,I don't mean to geek out on you.
+Dialogue: 0,0:05:05.67,0:05:07.00,Default,,0,0,0,,But, uh..\NWell, I just..
+Dialogue: 0,0:05:07.00,0:05:08.43,Default,,0,0,0,,I-I just can't believe
+Dialogue: 0,0:05:08.43,0:05:10.33,Default,,0,0,0,,I'm talking to Jasmine Lee.
+Dialogue: 0,0:05:10.33,0:05:13.46,Default,,0,0,0,,Oh, ooh, oh, could I just\Nget a quick snapshot with you?
+Dialogue: 0,0:05:13.47,0:05:15.44,Default,,0,0,0,,Please, just.. Oh, I'm truly\Nsorry. Really, really sorry.
+Dialogue: 0,0:05:15.43,0:05:17.86,Default,,0,0,0,,- It would mean so much.\N- No, that's fine.
+Dialogue: 0,0:05:17.87,0:05:19.77,Default,,0,0,0,,Wow, just when did Ah-Mah
+Dialogue: 0,0:05:19.77,0:05:21.44,Default,,0,0,0,,become such a rock star?
+Dialogue: 0,0:05:21.43,0:05:23.53,Default,,0,0,0,,Don't be daft, your grandmother
+Dialogue: 0,0:05:23.53,0:05:26.10,Default,,0,0,0,,was one of the most\Nsuccessful Te Xuan Zes
+Dialogue: 0,0:05:26.10,0:05:27.93,Default,,0,0,0,,ever to bear the mantel.
+Dialogue: 0,0:05:27.93,0:05:29.46,Default,,0,0,0,,She's a legend.
+Dialogue: 0,0:05:29.47,0:05:31.27,Default,,0,0,0,,Well, if Ah-Mah\Nwas such hot stuff
+Dialogue: 0,0:05:31.27,0:05:33.57,Default,,0,0,0,,why is it on me\Nto take care of business?
+Dialogue: 0,0:05:33.57,0:05:35.04,Default,,0,0,0,,You rock, Jasmine!
+Dialogue: 0,0:05:35.03,0:05:36.83,Default,,0,0,0,,You hear me? Rock!
+Dialogue: 0,0:05:36.83,0:05:39.26,Default,,0,0,0,,Thank you, I try.\NThanks. Thank you.
+Dialogue: 0,0:05:39.27,0:05:42.10,Default,,0,0,0,,Ah-ha..\NOkay, I'm outta here.
+Dialogue: 0,0:05:42.10,0:05:43.37,Default,,0,0,0,,What? Ah-Mah!
+Dialogue: 0,0:05:43.37,0:05:45.17,Default,,0,0,0,,Y-you're just gonna leave me?
+Dialogue: 0,0:05:45.17,0:05:48.20,Default,,0,0,0,,Oh, it's like a ``Star Trek``\Nconvention for Monsters.
+Dialogue: 0,0:05:48.20,0:05:49.90,Default,,0,0,0,,You'll be fine.
+Dialogue: 0,0:05:49.90,0:05:51.07,Default,,0,0,0,,If I stay here,\Nwe won't be able
+Dialogue: 0,0:05:51.07,0:05:52.87,Default,,0,0,0,,to walk five feet\Nwithout being mobbed.
+Dialogue: 0,0:05:52.87,0:05:54.77,Default,,0,0,0,,Yeah, I noticed,\Nyou're like Elvis
+Dialogue: 0,0:05:54.77,0:05:56.27,Default,,0,0,0,,coming back to Graceland.
+Dialogue: 0,0:05:56.27,0:05:57.87,Default,,0,0,0,,That's why I have to go.
+Dialogue: 0,0:05:57.87,0:05:59.37,Default,,0,0,0,,The community of magic\Nhas to see
+Dialogue: 0,0:05:59.37,0:06:01.47,Default,,0,0,0,,that you are the protector now.
+Dialogue: 0,0:06:01.47,0:06:03.07,Default,,0,0,0,,Have fun, be good\Nand don't let Ray Ray
+Dialogue: 0,0:06:03.07,0:06:05.10,Default,,0,0,0,,or Monroe eat chocolate.
+Dialogue: 0,0:06:09.90,0:06:12.37,Default,,0,0,0,,Sir, Jasmine Lee\Nis leaving the facility.
+Dialogue: 0,0:06:12.37,0:06:14.34,Default,,0,0,0,,- 'Should we detain her?'\N- Negative.
+Dialogue: 0,0:06:14.33,0:06:17.40,Default,,0,0,0,,We're not in position. We'll\Nhave to come back for her later.
+Dialogue: 0,0:06:17.40,0:06:19.60,Default,,0,0,0,,- 'Proceed to checkpoints.'\N- Yes, sir.
+Dialogue: 0,0:06:20.40,0:06:22.17,Default,,0,0,0,,(Juniper)\N'But we almost try'
+Dialogue: 0,0:06:22.17,0:06:25.54,Default,,0,0,0,,'to, um, continue on the road\Nof good magic.'
+Dialogue: 0,0:06:25.53,0:06:28.00,Default,,0,0,0,,Because if we, uh
+Dialogue: 0,0:06:28.00,0:06:30.63,Default,,0,0,0,,if we deviate from the path of
+Dialogue: 0,0:06:30.63,0:06:33.16,Default,,0,0,0,,you know, the goodness,\Nwe will find ourselves
+Dialogue: 0,0:06:33.17,0:06:35.50,Default,,0,0,0,,up to our armpits\Nin the evil stuff
+Dialogue: 0,0:06:35.50,0:06:38.07,Default,,0,0,0,,'and we can't have that,\Ncan we?'
+Dialogue: 0,0:06:39.03,0:06:40.33,Default,,0,0,0,,'Thank you.'
+Dialogue: 0,0:06:41.87,0:06:44.10,Default,,0,0,0,,Well, I suppose\Nit could be going worse.
+Dialogue: 0,0:06:44.10,0:06:46.23,Default,,0,0,0,,Yeah, she could puke
+Dialogue: 0,0:06:46.23,0:06:48.70,Default,,0,0,0,,or set her hair on fire.
+Dialogue: 0,0:06:48.70,0:06:50.33,Default,,0,0,0,,Oh, uh, now, um
+Dialogue: 0,0:06:50.33,0:06:53.33,Default,,0,0,0,,I'm told we have some time, so..
+Dialogue: 0,0:06:53.33,0:06:55.50,Default,,0,0,0,,Well, if any of you\Nhave any questions
+Dialogue: 0,0:06:55.50,0:06:56.80,Default,,0,0,0,,I'd be happy to..
+Dialogue: 0,0:06:56.80,0:06:59.23,Default,,0,0,0,,Oh! Y-yeah, you there.
+Dialogue: 0,0:06:59.23,0:07:00.56,Default,,0,0,0,,Yes, you have a question?
+Dialogue: 0,0:07:00.57,0:07:02.34,Default,,0,0,0,,Over the summer,\Nyou managed to fight back
+Dialogue: 0,0:07:02.33,0:07:04.10,Default,,0,0,0,,a Hemming Goblin,\Nwho was attempting
+Dialogue: 0,0:07:04.10,0:07:06.97,Default,,0,0,0,,to reverse a fourth\Ndimensional bi portal?
+Dialogue: 0,0:07:06.97,0:07:08.27,Default,,0,0,0,,I did?
+Dialogue: 0,0:07:08.27,0:07:10.14,Default,,0,0,0,,Oh, um, is he a big dude
+Dialogue: 0,0:07:10.13,0:07:12.46,Default,,0,0,0,,kinda like a huge ferret\Nwith tentacles?
+Dialogue: 0,0:07:12.47,0:07:13.64,Default,,0,0,0,,Yes.
+Dialogue: 0,0:07:13.63,0:07:14.86,Default,,0,0,0,,How did you dispatch him?
+Dialogue: 0,0:07:14.87,0:07:16.57,Default,,0,0,0,,I assume it was\Na reintegration spell
+Dialogue: 0,0:07:16.57,0:07:18.17,Default,,0,0,0,,but I heard that you may\Nhave surprised him
+Dialogue: 0,0:07:18.17,0:07:20.60,Default,,0,0,0,,and implemented\NBanok's Gambit.
+Dialogue: 0,0:07:20.60,0:07:21.93,Default,,0,0,0,,Well, um
+Dialogue: 0,0:07:21.93,0:07:23.66,Default,,0,0,0,,I mostly just beat him up.
+Dialogue: 0,0:07:23.67,0:07:25.17,Default,,0,0,0,,- O..\N- Kay.
+Dialogue: 0,0:07:25.17,0:07:26.70,Default,,0,0,0,,I guess that would work, too.
+Dialogue: 0,0:07:26.70,0:07:28.00,Default,,0,0,0,,Yes, I wonder.
+Dialogue: 0,0:07:28.00,0:07:29.73,Default,,0,0,0,,Is your grandmother, Jasmine Lee
+Dialogue: 0,0:07:29.73,0:07:32.50,Default,,0,0,0,,going to be attending\Nthis year's convention?
+Dialogue: 0,0:07:32.50,0:07:33.93,Default,,0,0,0,,Uh, nope. Just me.
+Dialogue: 0,0:07:33.93,0:07:35.66,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:07:35.67,0:07:39.10,Default,,0,0,0,,Uh, does your grandmother\Nhave a website?
+Dialogue: 0,0:07:39.10,0:07:41.30,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:07:45.07,0:07:46.87,Default,,0,0,0,,Dude, this is the best
+Dialogue: 0,0:07:46.87,0:07:48.57,Default,,0,0,0,,monster convention ever.
+Dialogue: 0,0:07:48.57,0:07:51.60,Default,,0,0,0,,Tons of stuff to buy.\NCheck these out.
+Dialogue: 0,0:07:52.13,0:07:54.10,Default,,0,0,0,,Cool, bro. Dig this.
+Dialogue: 0,0:07:54.10,0:07:55.63,Default,,0,0,0,,Breath freshener.
+Dialogue: 0,0:07:56.57,0:07:57.90,Default,,0,0,0,,whoosh
+Dialogue: 0,0:07:57.90,0:07:59.60,Default,,0,0,0,,Oh, nice.
+Dialogue: 0,0:08:00.27,0:08:01.54,Default,,0,0,0,,Minty.
+Dialogue: 0,0:08:03.07,0:08:04.27,Default,,0,0,0,,Like, how big a bummer
+Dialogue: 0,0:08:04.27,0:08:06.50,Default,,0,0,0,,is that Jasmine Lee\Nis a no-show?
+Dialogue: 0,0:08:06.50,0:08:09.17,Default,,0,0,0,,Instead, we get this\Nteenaged neophyte.
+Dialogue: 0,0:08:09.17,0:08:11.00,Default,,0,0,0,,Gee, how boring
+Dialogue: 0,0:08:11.00,0:08:12.97,Default,,0,0,0,,was that speech of hers?
+Dialogue: 0,0:08:12.97,0:08:15.57,Default,,0,0,0,,Man, I hope she fights\Nbetter than she talks
+Dialogue: 0,0:08:15.57,0:08:16.90,Default,,0,0,0,,or we're all gonna be\Nshoveling dirt
+Dialogue: 0,0:08:16.90,0:08:18.57,Default,,0,0,0,,'in the Underworld someday.'
+Dialogue: 0,0:08:18.57,0:08:20.67,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:08:20.67,0:08:23.10,Default,,0,0,0,,Man, I'm starving like Marvin.
+Dialogue: 0,0:08:23.10,0:08:24.80,Default,,0,0,0,,Is the food court in here?
+Dialogue: 0,0:08:24.80,0:08:26.83,Default,,0,0,0,,Dude, I'm not sure.
+Dialogue: 0,0:08:26.83,0:08:29.73,Default,,0,0,0,,Is this Exhibit Hall B-27?
+Dialogue: 0,0:08:29.73,0:08:30.96,Default,,0,0,0,,Are we, um..
+Dialogue: 0,0:08:30.97,0:08:33.17,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:08:33.57,0:08:35.60,Default,,0,0,0,,[clicking]
+Dialogue: 0,0:08:36.87,0:08:38.94,Default,,0,0,0,,whirr
+Dialogue: 0,0:08:38.93,0:08:41.03,Default,,0,0,0,,Oh! Sorry, wrong room.
+Dialogue: 0,0:08:41.03,0:08:43.10,Default,,0,0,0,,Yeah, uh..\NWe'll just be going.
+Dialogue: 0,0:08:43.10,0:08:44.47,Default,,0,0,0,,'Um, sorry that we..'
+Dialogue: 0,0:08:44.93,0:08:47.00,Default,,0,0,0,,thump
+Dialogue: 0,0:08:47.00,0:08:49.03,Default,,0,0,0,,Sir, it appears\Nwe have a breach.
+Dialogue: 0,0:08:49.03,0:08:51.06,Default,,0,0,0,,But not compromised.
+Dialogue: 0,0:08:51.07,0:08:52.47,Default,,0,0,0,,All of you relax.
+Dialogue: 0,0:08:52.47,0:08:55.34,Default,,0,0,0,,Operation ``Zoo Trip``\Nis still a-go.
+Dialogue: 0,0:08:55.33,0:08:58.16,Default,,0,0,0,,Years of planning,\Nyears of pain..
+Dialogue: 0,0:08:58.17,0:08:59.77,Default,,0,0,0,,...has all come to this.
+Dialogue: 0,0:08:59.77,0:09:02.30,Default,,0,0,0,,Today, I will have my revenge.
+Dialogue: 0,0:09:05.07,0:09:06.70,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:09:07.70,0:09:09.73,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:09:12.60,0:09:14.77,Default,,0,0,0,,[audience cheering]
+Dialogue: 0,0:09:14.77,0:09:16.80,Default,,0,0,0,,(Juniper)\N'But you're not\Nlistening to me.'
+Dialogue: 0,0:09:16.80,0:09:19.73,Default,,0,0,0,,I am a cunning investigator\Nwho roots out evil.
+Dialogue: 0,0:09:19.73,0:09:22.33,Default,,0,0,0,,I do not have magical powers\Nlike the rest of these guys.
+Dialogue: 0,0:09:22.33,0:09:24.80,Default,,0,0,0,,I don't breathe fire\Nor sweat mud
+Dialogue: 0,0:09:24.80,0:09:26.43,Default,,0,0,0,,or turn myself\Ninto a giant eggplant--
+Dialogue: 0,0:09:26.43,0:09:28.60,Default,,0,0,0,,(Arthur)\N'Oh, Juniper, you'll be fine.'
+Dialogue: 0,0:09:28.60,0:09:31.47,Default,,0,0,0,,Everyone is simply curious\Nabout what you can do.
+Dialogue: 0,0:09:31.47,0:09:34.50,Default,,0,0,0,,Just go out there\Nand strut your stuff.
+Dialogue: 0,0:09:34.50,0:09:37.63,Default,,0,0,0,,Well, uh, well, can you give me\Nsomebody to beat up?
+Dialogue: 0,0:09:37.63,0:09:39.10,Default,,0,0,0,,I-I can do that.
+Dialogue: 0,0:09:39.10,0:09:41.57,Default,,0,0,0,,I whoop butt\Nand that's what I do.
+Dialogue: 0,0:09:43.37,0:09:45.27,Default,,0,0,0,,Yeah, listen. Listen, listen.
+Dialogue: 0,0:09:45.27,0:09:46.74,Default,,0,0,0,,We're in this bowling alley
+Dialogue: 0,0:09:46.73,0:09:48.16,Default,,0,0,0,,filled with elves, right?
+Dialogue: 0,0:09:48.17,0:09:49.50,Default,,0,0,0,,And nobody ever\Ntold me that elves
+Dialogue: 0,0:09:49.50,0:09:51.73,Default,,0,0,0,,were that allergic\Nto fried foods.
+Dialogue: 0,0:09:51.73,0:09:53.00,Default,,0,0,0,,And it was around this time
+Dialogue: 0,0:09:53.00,0:09:55.47,Default,,0,0,0,,that I gave all these elves..
+Dialogue: 0,0:09:55.47,0:09:57.34,Default,,0,0,0,,..French fries!
+Dialogue: 0,0:09:57.33,0:09:59.90,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:09:59.90,0:10:01.27,Default,,0,0,0,,Hey, Ronnie, come here.
+Dialogue: 0,0:10:01.27,0:10:03.80,Default,,0,0,0,,Take a listen to this kid.
+Dialogue: 0,0:10:03.80,0:10:06.93,Default,,0,0,0,,Is that when the saw\N[indistinct] monkeys got out?
+Dialogue: 0,0:10:06.93,0:10:09.03,Default,,0,0,0,,No, no, no,\Nthat was right before
+Dialogue: 0,0:10:09.03,0:10:11.53,Default,,0,0,0,,we got us a patoot\Nwho ate half the house.
+Dialogue: 0,0:10:11.53,0:10:13.23,Default,,0,0,0,,And all our toilets.
+Dialogue: 0,0:10:13.23,0:10:15.96,Default,,0,0,0,,What's with you guys\Nand eating toilets?
+Dialogue: 0,0:10:15.97,0:10:17.70,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:10:19.27,0:10:20.54,Default,,0,0,0,,The kid's a stitch, isn't he?
+Dialogue: 0,0:10:20.53,0:10:23.13,Default,,0,0,0,,Oh, yes. His hilarity\Nknows no end.
+Dialogue: 0,0:10:23.13,0:10:25.40,Default,,0,0,0,,Uh, so you work for Ray Ray?
+Dialogue: 0,0:10:25.40,0:10:27.83,Default,,0,0,0,,Work for..\NOf all the..
+Dialogue: 0,0:10:27.83,0:10:29.06,Default,,0,0,0,,I'm Monroe.
+Dialogue: 0,0:10:29.07,0:10:31.40,Default,,0,0,0,,I am the Magical Advisor\Nto the Te Xuan Ze.
+Dialogue: 0,0:10:31.40,0:10:33.13,Default,,0,0,0,,Y-you don't recognize me?
+Dialogue: 0,0:10:33.13,0:10:35.33,Default,,0,0,0,,- Should I?\N- Yes.
+Dialogue: 0,0:10:35.33,0:10:37.00,Default,,0,0,0,,I personally banished you
+Dialogue: 0,0:10:37.00,0:10:38.43,Default,,0,0,0,,to the realm of the ice giants.
+Dialogue: 0,0:10:38.43,0:10:40.90,Default,,0,0,0,,That was you?\NMm, nope.
+Dialogue: 0,0:10:40.90,0:10:42.80,Default,,0,0,0,,You'd think I'd remember\Nsomething like that.
+Dialogue: 0,0:10:42.80,0:10:44.43,Default,,0,0,0,,You always been a dog?
+Dialogue: 0,0:10:45.00,0:10:46.77,Default,,0,0,0,,Oh, for pity's sake.
+Dialogue: 0,0:10:46.77,0:10:48.50,Default,,0,0,0,,Okay, alright.
+Dialogue: 0,0:10:48.50,0:10:50.53,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:10:54.27,0:10:57.44,Default,,0,0,0,,Yes, that was Barook,\Nthe Flame Beast.
+Dialogue: 0,0:10:57.43,0:11:00.83,Default,,0,0,0,,And now, let's hear it\Nfor the Te Xuan Ze
+Dialogue: 0,0:11:00.83,0:11:03.33,Default,,0,0,0,,Juniper Lee!
+Dialogue: 0,0:11:03.33,0:11:06.20,Default,,0,0,0,,Uh, thanks, uh..\NThanks, um..
+Dialogue: 0,0:11:06.20,0:11:08.57,Default,,0,0,0,,I don't exactly\Nhave anything snazzy
+Dialogue: 0,0:11:08.57,0:11:10.37,Default,,0,0,0,,for you folks, but, um..
+Dialogue: 0,0:11:11.53,0:11:13.03,Default,,0,0,0,,Well, I can show you
+Dialogue: 0,0:11:13.03,0:11:16.06,Default,,0,0,0,,how a Te Xuan Ze\Ncan kick it out.
+Dialogue: 0,0:11:16.07,0:11:18.60,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:11:18.60,0:11:20.63,Default,,0,0,0,,clank clank
+Dialogue: 0,0:11:22.40,0:11:23.63,Default,,0,0,0,,whoosh
+Dialogue: 0,0:11:24.27,0:11:26.47,Default,,0,0,0,,thump thump thump
+Dialogue: 0,0:11:28.50,0:11:29.47,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:11:29.47,0:11:30.90,Default,,0,0,0,,[yawning]
+Dialogue: 0,0:11:30.90,0:11:31.90,Default,,0,0,0,,[slurping]
+Dialogue: 0,0:11:31.90,0:11:34.07,Default,,0,0,0,,Oh, jerks.
+Dialogue: 0,0:11:34.07,0:11:35.84,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:11:35.83,0:11:40.80,Default,,0,0,0,,The nominees for Most Ferocious\NBipedal Serpents are..
+Dialogue: 0,0:11:42.80,0:11:44.63,Default,,0,0,0,,'Viggon, the Horrible'
+Dialogue: 0,0:11:45.53,0:11:47.86,Default,,0,0,0,,'Marzak, the Hair Troll'
+Dialogue: 0,0:11:48.83,0:11:51.20,Default,,0,0,0,,'Dr. Horatio Burkelman'
+Dialogue: 0,0:11:51.93,0:11:54.63,Default,,0,0,0,,'Danny ``Boom Boom`` Python'
+Dialogue: 0,0:11:55.33,0:11:57.30,Default,,0,0,0,,and the Carloff goes to..
+Dialogue: 0,0:11:58.27,0:11:59.77,Default,,0,0,0,,Viggon, the Horrible.
+Dialogue: 0,0:12:00.47,0:12:02.37,Default,,0,0,0,,[applause]
+Dialogue: 0,0:12:02.37,0:12:05.44,Default,,0,0,0,,(Ray Ray)\NWhoo! Way to go, Viggon.
+Dialogue: 0,0:12:05.43,0:12:08.53,Default,,0,0,0,,Whoo-hoo! Long time comin', pal.
+Dialogue: 0,0:12:08.53,0:12:10.03,Default,,0,0,0,,Ugh. What a croc.
+Dialogue: 0,0:12:10.03,0:12:12.43,Default,,0,0,0,,I wasn't even nominated\Nfor Best Newcomer.
+Dialogue: 0,0:12:12.43,0:12:15.13,Default,,0,0,0,,Oh, man, or best use\Nof banishment spells.
+Dialogue: 0,0:12:15.13,0:12:17.33,Default,,0,0,0,,I live off of banishment spells.
+Dialogue: 0,0:12:17.33,0:12:19.26,Default,,0,0,0,,Hey, you don't hear me\Ncomplaining
+Dialogue: 0,0:12:19.27,0:12:20.57,Default,,0,0,0,,about not getting nominated
+Dialogue: 0,0:12:20.57,0:12:23.64,Default,,0,0,0,,for Best Anthropomorphic\NAnimal Advisor.
+Dialogue: 0,0:12:23.63,0:12:25.16,Default,,0,0,0,,I mean, it's all politics.
+Dialogue: 0,0:12:25.17,0:12:26.94,Default,,0,0,0,,Just because I don't catch spot
+Dialogue: 0,0:12:26.93,0:12:28.90,Default,,0,0,0,,or attend the union functions.
+Dialogue: 0,0:12:28.90,0:12:31.53,Default,,0,0,0,,I better give it\Nto that chimpanzee Roscoe.
+Dialogue: 0,0:12:31.53,0:12:32.90,Default,,0,0,0,,[cell phone ringing]
+Dialogue: 0,0:12:32.90,0:12:33.87,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:33.87,0:12:34.97,Default,,0,0,0,,Hello, June.
+Dialogue: 0,0:12:34.97,0:12:36.20,Default,,0,0,0,,I'm just checking in.
+Dialogue: 0,0:12:36.20,0:12:38.17,Default,,0,0,0,,How goes your first\NMagical Convergence?
+Dialogue: 0,0:12:38.17,0:12:40.64,Default,,0,0,0,,Oh, awful. They hate me.
+Dialogue: 0,0:12:40.63,0:12:42.86,Default,,0,0,0,,June, they don't know you.
+Dialogue: 0,0:12:42.87,0:12:44.04,Default,,0,0,0,,It takes time.
+Dialogue: 0,0:12:44.03,0:12:46.06,Default,,0,0,0,,You have to earn their trust.
+Dialogue: 0,0:12:46.07,0:12:47.67,Default,,0,0,0,,Yeah, well,\Nfrom the looks of things
+Dialogue: 0,0:12:47.67,0:12:49.87,Default,,0,0,0,,I'm not sure I'll ever\Nbe able to do that.
+Dialogue: 0,0:12:49.87,0:12:51.17,Default,,0,0,0,,June.
+Dialogue: 0,0:12:51.17,0:12:53.07,Default,,0,0,0,,You have only just begun.
+Dialogue: 0,0:12:53.07,0:12:55.37,Default,,0,0,0,,Please, trust me\Nwhen I tell you this.
+Dialogue: 0,0:12:55.37,0:12:57.57,Default,,0,0,0,,You will become\Na powerful warrior.
+Dialogue: 0,0:12:57.57,0:13:00.14,Default,,0,0,0,,More capable\Nthan you can ever imagine.
+Dialogue: 0,0:13:00.13,0:13:02.43,Default,,0,0,0,,[sighs]\NWell, I gotta tell you.
+Dialogue: 0,0:13:02.43,0:13:04.53,Default,,0,0,0,,It seems pretty hard to believe.
+Dialogue: 0,0:13:05.10,0:13:06.77,Default,,0,0,0,,[audience cheering]
+Dialogue: 0,0:13:06.77,0:13:08.80,Default,,0,0,0,,[clicking]
+Dialogue: 0,0:13:09.73,0:13:11.20,Default,,0,0,0,,All agents are in position, sir.
+Dialogue: 0,0:13:11.20,0:13:13.97,Default,,0,0,0,,Very good.\NAll of you stay sharp.
+Dialogue: 0,0:13:13.97,0:13:15.94,Default,,0,0,0,,Any mistake will be your last.
+Dialogue: 0,0:13:15.93,0:13:18.16,Default,,0,0,0,,These creatures\Ndo not dispense mercy
+Dialogue: 0,0:13:18.17,0:13:21.17,Default,,0,0,0,,so don't show them\Nany mercy in return.
+Dialogue: 0,0:13:21.17,0:13:22.94,Default,,0,0,0,,Thank you, thank you.
+Dialogue: 0,0:13:22.93,0:13:25.76,Default,,0,0,0,,Believe me,\Nthis poor enchanted chimpanzee
+Dialogue: 0,0:13:25.77,0:13:28.50,Default,,0,0,0,,from Yorkshire never thought\Nhe'd grow up to win
+Dialogue: 0,0:13:28.50,0:13:31.67,Default,,0,0,0,,Best Anthropomorphic\NAnimal Sidekick.
+Dialogue: 0,0:13:31.67,0:13:33.90,Default,,0,0,0,,Stupid chimpanzee.
+Dialogue: 0,0:13:33.90,0:13:35.53,Default,,0,0,0,,Thank you, thank you all again.
+Dialogue: 0,0:13:36.67,0:13:38.74,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:13:38.73,0:13:40.76,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:13:47.13,0:13:49.63,Default,,0,0,0,,[clamoring]
+Dialogue: 0,0:13:49.63,0:13:51.06,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:13:54.67,0:13:56.07,Default,,0,0,0,,[screams]
+Dialogue: 0,0:14:01.40,0:14:03.83,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:03.83,0:14:05.43,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:14:05.43,0:14:06.93,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:14:06.93,0:14:08.20,Default,,0,0,0,,Oh!
+Dialogue: 0,0:14:10.73,0:14:12.13,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:14:14.60,0:14:16.87,Default,,0,0,0,,Monroe, what's happening?
+Dialogue: 0,0:14:16.87,0:14:19.24,Default,,0,0,0,,Stay down, lad.\NI've got to get to June.
+Dialogue: 0,0:14:19.23,0:14:22.30,Default,,0,0,0,,- We.. Oh.\N- Monroe!
+Dialogue: 0,0:14:22.30,0:14:24.03,Default,,0,0,0,,(monster #1)\N'Joey, run, Joey!'
+Dialogue: 0,0:14:24.03,0:14:26.90,Default,,0,0,0,,- Wait, what's that?\N- 'June, what's wrong?'
+Dialogue: 0,0:14:26.90,0:14:29.07,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:14:32.90,0:14:34.33,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:14:35.47,0:14:37.50,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:14:42.73,0:14:44.76,Default,,0,0,0,,whoosh
+Dialogue: 0,0:14:47.10,0:14:49.30,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:14:50.80,0:14:52.20,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:14:53.03,0:14:54.80,Default,,0,0,0,,thud
+Dialogue: 0,0:14:54.80,0:14:56.23,Default,,0,0,0,,creak
+Dialogue: 0,0:14:57.63,0:14:59.20,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:14:59.77,0:15:01.17,Default,,0,0,0,,boom
+Dialogue: 0,0:15:01.67,0:15:03.70,Default,,0,0,0,,[buzzing]
+Dialogue: 0,0:15:04.97,0:15:06.87,Default,,0,0,0,,- Oh, no.\N- Juniper.
+Dialogue: 0,0:15:06.87,0:15:08.10,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:15:08.10,0:15:09.80,Default,,0,0,0,,Uh, human beings attacking
+Dialogue: 0,0:15:09.80,0:15:10.97,Default,,0,0,0,,the magical creatures.
+Dialogue: 0,0:15:10.97,0:15:12.47,Default,,0,0,0,,There's a ton of them,\Nall these guys
+Dialogue: 0,0:15:12.47,0:15:14.60,Default,,0,0,0,,are shooting everyone\Nwith lasers.
+Dialogue: 0,0:15:15.27,0:15:17.04,Default,,0,0,0,,June, get out of there.
+Dialogue: 0,0:15:17.03,0:15:18.23,Default,,0,0,0,,Right now.
+Dialogue: 0,0:15:18.23,0:15:21.13,Default,,0,0,0,,I want you\Nto turn around and run. Go!
+Dialogue: 0,0:15:21.13,0:15:23.13,Default,,0,0,0,,But.. What? No.
+Dialogue: 0,0:15:23.13,0:15:24.83,Default,,0,0,0,,Ah-Mah, I have to help them..
+Dialogue: 0,0:15:26.40,0:15:29.20,Default,,0,0,0,,June? June!
+Dialogue: 0,0:15:29.93,0:15:31.33,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:32.70,0:15:34.13,Default,,0,0,0,,click
+Dialogue: 0,0:15:41.13,0:15:43.33,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:44.53,0:15:45.73,Default,,0,0,0,,clang
+Dialogue: 0,0:15:45.73,0:15:47.43,Default,,0,0,0,,swish
+Dialogue: 0,0:15:47.43,0:15:48.70,Default,,0,0,0,,bling
+Dialogue: 0,0:15:49.63,0:15:51.66,Default,,0,0,0,,[clatters]
+Dialogue: 0,0:15:53.97,0:15:57.14,Default,,0,0,0,,Hang on, babies.\NAh-Mah's on her way.
+Dialogue: 0,0:16:01.83,0:16:03.30,Default,,0,0,0,,All targets are neutralized.
+Dialogue: 0,0:16:03.30,0:16:05.57,Default,,0,0,0,,Beta Squad,\Ncome in for transport.
+Dialogue: 0,0:16:07.37,0:16:09.70,Default,,0,0,0,,You Men in Black,\NX-File nimrods
+Dialogue: 0,0:16:09.70,0:16:11.30,Default,,0,0,0,,are messing with the wrong guy.
+Dialogue: 0,0:16:11.30,0:16:13.70,Default,,0,0,0,,Do you know who I am?
+Dialogue: 0,0:16:13.70,0:16:14.97,Default,,0,0,0,,Sir, we found this human boy
+Dialogue: 0,0:16:14.97,0:16:17.04,Default,,0,0,0,,and this paranormally\Nenhanced dog.
+Dialogue: 0,0:16:17.03,0:16:20.00,Default,,0,0,0,,Oh, I know who these are.
+Dialogue: 0,0:16:20.00,0:16:22.20,Default,,0,0,0,,This is the sibling\Nto the Te Xuan Ze
+Dialogue: 0,0:16:22.20,0:16:24.97,Default,,0,0,0,,'and this abomination\Nis her dog sidekick.'
+Dialogue: 0,0:16:24.97,0:16:26.74,Default,,0,0,0,,Oh, wonderful.
+Dialogue: 0,0:16:26.73,0:16:29.20,Default,,0,0,0,,This is who remembers me.
+Dialogue: 0,0:16:29.20,0:16:32.03,Default,,0,0,0,,So, you're the head monkey\Nin charge?
+Dialogue: 0,0:16:32.03,0:16:34.26,Default,,0,0,0,,Well, good,\N'cause when my sister gets here
+Dialogue: 0,0:16:34.27,0:16:37.00,Default,,0,0,0,,I wanna tell her who gets\Ntheir butt handed to him first.
+Dialogue: 0,0:16:37.00,0:16:39.27,Default,,0,0,0,,- Ugh!\N- Poor lass.
+Dialogue: 0,0:16:39.27,0:16:40.67,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:16:40.67,0:16:42.50,Default,,0,0,0,,What's gonna happen to us?
+Dialogue: 0,0:16:42.50,0:16:45.53,Default,,0,0,0,,You and these freaks will all be\Ntaken to a secure facility
+Dialogue: 0,0:16:45.53,0:16:48.30,Default,,0,0,0,,where you will no longer\Nbe able to infect humanity.
+Dialogue: 0,0:16:48.30,0:16:50.40,Default,,0,0,0,,- For how long?\N- Don't know.
+Dialogue: 0,0:16:50.40,0:16:52.00,Default,,0,0,0,,How long do you plan to live?
+Dialogue: 0,0:16:52.00,0:16:55.17,Default,,0,0,0,,[gasps]\NMonroe, who are these guys?
+Dialogue: 0,0:16:55.17,0:16:56.64,Default,,0,0,0,,They are a group called HAM.
+Dialogue: 0,0:16:56.63,0:16:58.90,Default,,0,0,0,,'Humans for the Abolishment\Nof Magic.'
+Dialogue: 0,0:16:58.90,0:17:01.83,Default,,0,0,0,,'They are human beings who wish\Nto rid the world of magic.'
+Dialogue: 0,0:17:01.83,0:17:03.40,Default,,0,0,0,,They are very bad people.
+Dialogue: 0,0:17:03.40,0:17:05.87,Default,,0,0,0,,- 'Move it, scum.'\N- Ow!
+Dialogue: 0,0:17:06.70,0:17:08.90,Default,,0,0,0,,Hey, you leave him alone!
+Dialogue: 0,0:17:08.90,0:17:13.20,Default,,0,0,0,,[laughs]\NSo speaks the great chosen one.
+Dialogue: 0,0:17:13.77,0:17:15.07,Default,,0,0,0,,You know, little girl
+Dialogue: 0,0:17:15.07,0:17:16.77,Default,,0,0,0,,of all the creatures here
+Dialogue: 0,0:17:16.77,0:17:19.04,Default,,0,0,0,,of all these\Nloathsome atrocities
+Dialogue: 0,0:17:19.03,0:17:20.83,Default,,0,0,0,,you're the worst.
+Dialogue: 0,0:17:20.83,0:17:22.90,Default,,0,0,0,,You're human\Nand you protect them.
+Dialogue: 0,0:17:22.90,0:17:25.03,Default,,0,0,0,,These, these monsters.
+Dialogue: 0,0:17:25.03,0:17:26.50,Default,,0,0,0,,Yeah, well,\Nthe only monster here
+Dialogue: 0,0:17:26.50,0:17:28.77,Default,,0,0,0,,is standing right\Nin front of me.
+Dialogue: 0,0:17:28.77,0:17:30.50,Default,,0,0,0,,Oh, tough talk.
+Dialogue: 0,0:17:30.50,0:17:33.07,Default,,0,0,0,,I've spent my life\Nstudying you people.
+Dialogue: 0,0:17:33.07,0:17:35.27,Default,,0,0,0,,I found ways\NI could see monsters
+Dialogue: 0,0:17:35.27,0:17:37.24,Default,,0,0,0,,and then I found ways\Nto capture them.
+Dialogue: 0,0:17:37.23,0:17:39.13,Default,,0,0,0,,And now you're done.
+Dialogue: 0,0:17:39.13,0:17:41.00,Default,,0,0,0,,And this nightmarish\Nworld of magic
+Dialogue: 0,0:17:41.00,0:17:42.27,Default,,0,0,0,,in coming to an end.
+Dialogue: 0,0:17:42.27,0:17:44.50,Default,,0,0,0,,And there nothing\Nyou can do about it.
+Dialogue: 0,0:17:44.50,0:17:47.00,Default,,0,0,0,,[clatters]
+Dialogue: 0,0:17:47.00,0:17:48.80,Default,,0,0,0,,Hi, kids. Sorry I'm late.
+Dialogue: 0,0:17:48.80,0:17:50.30,Default,,0,0,0,,- Ah-Mah!\N- Ah-Mah!
+Dialogue: 0,0:17:50.30,0:17:52.77,Default,,0,0,0,,[gasps]\NJasmine Lee.
+Dialogue: 0,0:17:52.77,0:17:54.80,Default,,0,0,0,,You just saved us a trip.
+Dialogue: 0,0:17:55.43,0:17:56.30,Default,,0,0,0,,Get her!
+Dialogue: 0,0:17:56.30,0:17:59.00,Default,,0,0,0,,[indistinct yelling]
+Dialogue: 0,0:17:59.00,0:18:00.37,Default,,0,0,0,,Ha!
+Dialogue: 0,0:18:00.37,0:18:02.37,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:04.00,0:18:05.37,Default,,0,0,0,,Hoo-ah!
+Dialogue: 0,0:18:05.90,0:18:07.30,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:18:07.77,0:18:09.80,Default,,0,0,0,,[screams]
+Dialogue: 0,0:18:10.73,0:18:12.33,Default,,0,0,0,,Holy mackerel.
+Dialogue: 0,0:18:12.33,0:18:14.00,Default,,0,0,0,,- Did you see that?\N- Ha-ha.
+Dialogue: 0,0:18:14.00,0:18:17.17,Default,,0,0,0,,I told you,\Nthe best there ever was.
+Dialogue: 0,0:18:17.17,0:18:18.84,Default,,0,0,0,,Oh, she's..
+Dialogue: 0,0:18:18.83,0:18:20.13,Default,,0,0,0,,...amazing.
+Dialogue: 0,0:18:20.13,0:18:22.36,Default,,0,0,0,,[clamoring]
+Dialogue: 0,0:18:22.37,0:18:24.40,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:18:26.03,0:18:27.73,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:18:27.73,0:18:29.06,Default,,0,0,0,,crash
+Dialogue: 0,0:18:29.73,0:18:32.00,Default,,0,0,0,,[chiming]
+Dialogue: 0,0:18:32.00,0:18:33.97,Default,,0,0,0,,- Are you hurt?\N- Nope, I'm okay.
+Dialogue: 0,0:18:33.97,0:18:35.17,Default,,0,0,0,,You want a piece of this action?
+Dialogue: 0,0:18:35.17,0:18:37.47,Default,,0,0,0,,- Your grandma could use a hand.\N- Yeah.
+Dialogue: 0,0:18:37.47,0:18:39.17,Default,,0,0,0,,Good. Let's rock.
+Dialogue: 0,0:18:39.60,0:18:40.60,Default,,0,0,0,,whoosh
+Dialogue: 0,0:18:40.60,0:18:42.33,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:43.53,0:18:44.73,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:45.40,0:18:46.63,Default,,0,0,0,,thud
+Dialogue: 0,0:18:47.90,0:18:49.10,Default,,0,0,0,,What a move.
+Dialogue: 0,0:18:49.10,0:18:51.87,Default,,0,0,0,,She makes Yoda\Nlook like Jabba The Hutt.
+Dialogue: 0,0:18:51.87,0:18:54.04,Default,,0,0,0,,Yeah. Get 'em, June.
+Dialogue: 0,0:18:54.03,0:18:56.03,Default,,0,0,0,,Hoo-ah!
+Dialogue: 0,0:18:56.03,0:18:57.73,Default,,0,0,0,,So is there a game plan here,\NAh-Mah
+Dialogue: 0,0:18:57.73,0:18:59.50,Default,,0,0,0,,or do we just keep\Nbusting heads?
+Dialogue: 0,0:18:59.50,0:19:01.03,Default,,0,0,0,,We're stalling until\Nthat scepter of mine
+Dialogue: 0,0:19:01.03,0:19:02.36,Default,,0,0,0,,gets to full power.
+Dialogue: 0,0:19:02.37,0:19:05.44,Default,,0,0,0,,So, yeah,\Nkeep smacking 'em down.
+Dialogue: 0,0:19:05.43,0:19:08.66,Default,,0,0,0,,We need backup. Get me\Ntwo more squads down here.
+Dialogue: 0,0:19:08.67,0:19:10.64,Default,,0,0,0,,Now. Move, move, move!
+Dialogue: 0,0:19:10.63,0:19:12.10,Default,,0,0,0,,Bring an army!
+Dialogue: 0,0:19:12.10,0:19:14.23,Default,,0,0,0,,You'll need it.
+Dialogue: 0,0:19:14.23,0:19:15.86,Default,,0,0,0,,Now, listen up, Lex Luthor.
+Dialogue: 0,0:19:15.87,0:19:17.87,Default,,0,0,0,,Your nightmarish plan\Nof destroying magic
+Dialogue: 0,0:19:17.87,0:19:18.90,Default,,0,0,0,,is coming to an end.
+Dialogue: 0,0:19:18.90,0:19:20.13,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:20.13,0:19:21.53,Default,,0,0,0,,[rattling]
+Dialogue: 0,0:19:22.83,0:19:24.06,Default,,0,0,0,,[groans]
+Dialogue: 0,0:19:25.73,0:19:27.33,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:27.33,0:19:30.26,Default,,0,0,0,,And there's nothing\Nyou can do about it.
+Dialogue: 0,0:19:31.17,0:19:33.70,Default,,0,0,0,,Here it comes. Hang on!
+Dialogue: 0,0:19:34.53,0:19:35.63,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:19:35.63,0:19:37.06,Default,,0,0,0,,boom
+Dialogue: 0,0:19:37.07,0:19:38.50,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:19:38.50,0:19:40.53,Default,,0,0,0,,[all cheering]
+Dialogue: 0,0:19:42.13,0:19:43.63,Default,,0,0,0,,What was that?
+Dialogue: 0,0:19:43.63,0:19:45.03,Default,,0,0,0,,A memorid scepter.
+Dialogue: 0,0:19:45.03,0:19:46.60,Default,,0,0,0,,It knocked out\Nand wiped the memories
+Dialogue: 0,0:19:46.60,0:19:49.37,Default,,0,0,0,,of every non-magical human being\Nin the building.
+Dialogue: 0,0:19:49.37,0:19:50.90,Default,,0,0,0,,Whoa, man.
+Dialogue: 0,0:19:50.90,0:19:52.37,Default,,0,0,0,,We should use that all the time.
+Dialogue: 0,0:19:52.37,0:19:54.00,Default,,0,0,0,,If you ever use it outside
+Dialogue: 0,0:19:54.00,0:19:55.77,Default,,0,0,0,,it'll zap every person on Earth.
+Dialogue: 0,0:19:55.77,0:19:57.80,Default,,0,0,0,,Oh. Okay. Indoor-use only.
+Dialogue: 0,0:19:58.77,0:20:01.77,Default,,0,0,0,,[all cheering]
+Dialogue: 0,0:20:04.13,0:20:05.83,Default,,0,0,0,,Dude, that was the most
+Dialogue: 0,0:20:05.83,0:20:08.43,Default,,0,0,0,,righteous display\Nof mystical battlement
+Dialogue: 0,0:20:08.43,0:20:09.86,Default,,0,0,0,,I have ever seen.
+Dialogue: 0,0:20:09.87,0:20:12.84,Default,,0,0,0,,Juniper Lee is like\NConan the Barbarian
+Dialogue: 0,0:20:12.83,0:20:14.40,Default,,0,0,0,,in a pair of blue jeans.
+Dialogue: 0,0:20:14.40,0:20:15.47,Default,,0,0,0,,Straight up.
+Dialogue: 0,0:20:15.47,0:20:17.64,Default,,0,0,0,,Let's go post it\Non the internet?
+Dialogue: 0,0:20:17.63,0:20:19.13,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:20:20.30,0:20:21.83,Default,,0,0,0,,- Ah-Mah..\N- Ah.
+Dialogue: 0,0:20:21.83,0:20:24.00,Default,,0,0,0,,I'm okay. I'm okay.
+Dialogue: 0,0:20:24.00,0:20:27.00,Default,,0,0,0,,I'm just way too old\Nfor this crud.
+Dialogue: 0,0:20:27.00,0:20:29.10,Default,,0,0,0,,I'm gonna sleep for a week.
+Dialogue: 0,0:20:29.10,0:20:32.00,Default,,0,0,0,,Ah-Mah, you were amazing.
+Dialogue: 0,0:20:32.00,0:20:33.77,Default,,0,0,0,,I-I-I never knew..
+Dialogue: 0,0:20:33.77,0:20:36.47,Default,,0,0,0,,Well.. I never, ever saw you..
+Dialogue: 0,0:20:36.47,0:20:39.80,Default,,0,0,0,,Ah-Mah, will I be\Nas good as that someday?
+Dialogue: 0,0:20:39.80,0:20:42.40,Default,,0,0,0,,No. You will be better.
+Dialogue: 0,0:20:42.40,0:20:44.60,Default,,0,0,0,,Ah-Mah, whoa!
+Dialogue: 0,0:20:44.60,0:20:45.93,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:20:45.93,0:20:48.20,Default,,0,0,0,,You have been\Nholding out on us.
+Dialogue: 0,0:20:48.20,0:20:50.80,Default,,0,0,0,,Honestly, anybody\Nwho kicks that much butt
+Dialogue: 0,0:20:50.80,0:20:52.17,Default,,0,0,0,,does not need my help
+Dialogue: 0,0:20:52.17,0:20:54.30,Default,,0,0,0,,taking out the garbage. Ha ha!
+Dialogue: 0,0:20:54.30,0:20:55.57,Default,,0,0,0,,It's just to get you\Nout of the house
+Dialogue: 0,0:20:55.57,0:20:57.40,Default,,0,0,0,,so June can talk\Nto me about boys.
+Dialogue: 0,0:20:57.40,0:21:00.33,Default,,0,0,0,,- Ha ha, Ah-Mah.\N- Oh, relax. Trust your Ah-Mah.
+Dialogue: 0,0:21:00.33,0:21:03.06,Default,,0,0,0,,- I know best.\N- You certainly do.
+Dialogue: 0,0:21:03.07,0:21:06.24,Default,,0,0,0,,(Juniper)\NHey, um, I don't have to come\Nback here tomorrow, do I?
+Dialogue: 0,0:21:06.23,0:21:07.60,Default,,0,0,0,,(Ah-Mah)\NIf you don't,\Nthere's gonna be
+Dialogue: 0,0:21:07.60,0:21:10.33,Default,,0,0,0,,an awful lot of disappointed\Nautograph seekers.
+Dialogue: 0,0:21:10.33,0:21:11.53,Default,,0,0,0,,(Juniper)\NBut, Ah-Mah..
+Dialogue: 0,0:21:11.53,0:21:13.80,Default,,0,0,0,,(Ah-Mah)\NI'm kidding, I'm kidding.
+Dialogue: 0,0:21:13.80,0:21:15.47,Default,,0,0,0,,Ray Ray, did you\Nget me a souve'
+Dialogue: 0,0:21:15.47,0:21:18.00,Default,,0,0,0,,(Ray Ray)\NYep, it says,\N``I came to Monster Con``
+Dialogue: 0,0:21:18.00,0:21:20.13,Default,,0,0,0,,``and all I got\Nwas this lousy T-shirt.``
+Dialogue: 0,0:21:20.13,0:21:22.10,Default,,0,0,0,,- 'They got that right.'\N- 'Ha ha ha!'
+Dialogue: 0,0:21:24.43,0:21:26.43,Default,,0,0,0,,'a three-ton spider\Nin that box?'
+Dialogue: 0,0:21:26.43,0:21:28.46,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:21:30.80,0:21:32.00,Default,,0,0,0,,Hey, Ray Ray.
+Dialogue: 0,0:21:32.00,0:21:34.53,Default,,0,0,0,,I found this awesome\Ndip in the pantry.
+Dialogue: 0,0:21:34.53,0:21:36.93,Default,,0,0,0,,That's not dip,\Nthat's my dog food.
+Dialogue: 0,0:21:36.93,0:21:39.96,Default,,0,0,0,,Well, check out the talking dog.
+Dialogue: 0,0:21:39.97,0:21:42.04,Default,,0,0,0,,Yeah, his name is Ramone.
+Dialogue: 0,0:21:42.03,0:21:43.26,Default,,0,0,0,,[growling]
+Dialogue: 0,0:21:43.27,0:21:45.90,Default,,0,0,0,,Atta boy, tough guy.\NGive it your best shot.
+Dialogue: 0,0:21:45.90,0:21:47.23,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:21:48.30,0:21:49.93,Default,,0,0,0,,(monster #2)\N'Oh, nice.'
+Dialogue: 0,0:21:49.93,0:21:51.60,Default,,0,0,0,,[sniffs]\N'Minty!'
